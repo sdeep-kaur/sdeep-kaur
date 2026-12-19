@@ -20,8 +20,8 @@ jobs:
         with:
           github_user_name: sdeep-kaur
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=%23ff6fa8&color_dots=%23fbe3ec,%23f5a3c2,%23ff6fa8,%23d6336c,%238c1d4b
+            dist/github-contribution-grid-snake-dark.svg?color_snake=%23ff9dc1&color_dots=%232b1a24,%234a2435,%237a3a56,%23b5547f,%23ff6fa8
       - name: push to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
