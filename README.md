@@ -1,5 +1,15 @@
 ### Hi, I'm Sukhdeep Kaur 👋
 
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sdeep-kaur/sdeep-kaur/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sdeep-kaur/sdeep-kaur/output/github-contribution-grid-snake.svg" />
+  <img alt="contribution snake animation" width="100%" src="https://raw.githubusercontent.com/sdeep-kaur/sdeep-kaur/output/github-contribution-grid-snake.svg" />
+</picture>
+
+</div>
+
 Open-source contributor fixing real bugs in Python, TypeScript, and Angular projects.
 Usually that means reproducing the issue first, writing a test for it, then the actual fix.
 
