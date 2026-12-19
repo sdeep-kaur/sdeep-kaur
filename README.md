@@ -1,12 +1,23 @@
 ### Hi, I'm Sukhdeep Kaur 👋
 
-I fix real bugs in open source projects. Usually that means reproducing the issue first, writing a test for it, then the actual fix.
+Open-source contributor fixing real bugs in Python, TypeScript, and Angular projects.
+Usually that means reproducing the issue first, writing a test for it, then the actual fix.
 
-**Recent contributions:**
+**Recent merged fixes:**
 - [transmute-app/transmute#401](https://github.com/transmute-app/transmute/pull/401): CSV to HTML conversion was mangling non-ASCII text (wrong fallback encoding in the HTML parser)
-- [transmute-app/transmute#404](https://github.com/transmute-app/transmute/pull/404): deleting a completed conversion was removing the wrong file
-- [openziti/ziti-console#1048](https://github.com/openziti/ziti-console/pull/1048): a date filter was silently failing because of double URL-encoding
-- [NixOS/nixos-homepage#2198](https://github.com/NixOS/nixos-homepage/pull/2198): fixed a skipped heading level for accessibility
+- [transmute-app/transmute#404](https://github.com/transmute-app/transmute/pull/404): deleting a completed conversion was removing the wrong file, not the original
+- [kaushikharsh99/skemora#137](https://github.com/kaushikharsh99/skemora/pull/137): annotated local `.safetensors` tensors with layer/module/category metadata
 - [ordewell/ordewell#446](https://github.com/ordewell/ordewell/pull/446): chat links weren't opening in the default browser
 
+**Currently open / in review:**
+- [Parsl/parsl#4203](https://github.com/Parsl/parsl/pull/4203): a completed future was stopping `set_bad_state_and_fail_all` from running
+- [openziti/ziti-console#1048](https://github.com/openziti/ziti-console/pull/1048): a date filter was silently failing from double URL-encoding
+- [NixOS/nixos-homepage#2198](https://github.com/NixOS/nixos-homepage/pull/2198): fixed a skipped heading level for accessibility
+- [zulip/zulip#40999](https://github.com/zulip/zulip/pull/40999): clamped multi-line DM names bleeding below their row
+
 Mostly working in Python, TypeScript, and Angular.
+
+**Elsewhere:**
+- Portfolio: _(add your link here)_
+- LinkedIn: _(add your link here)_
+- Email: _(add your link here)_
