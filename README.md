@@ -17,5 +17,8 @@ Usually that means reproducing the issue first, writing a test for it, then the 
 
 Mostly working in Python, TypeScript, and Angular.
 
+**Side project:**
+- [ECHOLANE](https://sdeep-kaur.github.io/echolane/): a one-button lane-dodge reflex game, single HTML file, no dependencies ([source](https://github.com/sdeep-kaur/echolane))
+
 **Elsewhere:**
 - Portfolio: [sdeep-kaur.github.io](https://sdeep-kaur.github.io/)
