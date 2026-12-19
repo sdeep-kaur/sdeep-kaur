@@ -18,6 +18,4 @@ Usually that means reproducing the issue first, writing a test for it, then the 
 Mostly working in Python, TypeScript, and Angular.
 
 **Elsewhere:**
-- Portfolio: _(add your link here)_
-- LinkedIn: _(add your link here)_
-- Email: _(add your link here)_
+- Portfolio: [sdeep-kaur.github.io](https://sdeep-kaur.github.io/)
